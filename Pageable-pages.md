@@ -1,0 +1,1 @@
+这里主要针对Data Models中```PageableListBaseModel```的子类的页面显示。这里我们将主要的功能提取并实现到https://github.com/BYR-App-Dev/byr_mobile_app/blob/master/lib/pages/page_components.dart。其中```ScrollableListMixin```是一个接口，包含了一个listview的定义，以及此listview对应的scrollcontroller
