@@ -1,4 +1,4 @@
-数据模型主要是和论坛后端API提供的数据相对应。论坛后端API提供JSON格式的数据，Dart有JSON序列化的库，可通过build runner直接生成序列化代码，相关模型在https://github.com/BYR-App-Dev/byr_mobile_app/blob/master/lib/nforum/nforum_structures.dart和https://github.com/BYR-App-Dev/byr_mobile_app/blob/master/lib/nforum/nforum_structures.g.dart 。
+数据模型主要是和论坛后端API提供的数据相对应。论坛后端API提供JSON格式的数据，Dart有JSON序列化的库，可通过build runner直接生成序列化代码，相关模型在https://github.com/BYR-App-Dev/byr_mobile_app/blob/master/lib/nforum/nforum_structures.dart 和 https://github.com/BYR-App-Dev/byr_mobile_app/blob/master/lib/nforum/nforum_structures.g.dart 。
 
 一个常见的后端返回的JSON数据可见下面的十大数据(内容只保留1条) 接口为https://bbs.byr.cn/open/widget/topten.json
 ```
